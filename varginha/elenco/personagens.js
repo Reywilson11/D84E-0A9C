@@ -76,7 +76,7 @@ function face(q,o){const m=o.em||'calma',lx=(o.look||0)*11,sd=q.st*1.3,bl=o.blin
  for(const s of[-1,1]){const ex=s*22+lx;
   if(bl||m=='choro'){limb([[ex-12,4],[ex,m=='choro'?-3:9],[ex+12,4]],5,'#1a0f0c')}
   else{ell(ex,3,12.5*big,11.5*big,'#fffaf0');const pr=m=='panico'?5:m=='medo'?5.6:7.5;circ(ex+(o.look||0)*4,4+(o.ly||0),pr,'#2a1710');circ(ex+(o.look||0)*4-2.5,1+(o.ly||0),2.2,'#fff');if(m!='panico'&&m!='medo')limb([[ex-13,-4],[ex,-11],[ex+13,-4]],4.5,'#1a0f0c')}
-  const br={calma:[-20,-20],feliz:[-21,-31],medo:[-21,-34],panico:[-26,-41],choro:[-15,-28],triste:[-17,-27],serio:[-23,-16]}[m];
+  const br={calma:[-20,-20],feliz:[-21,-31],medo:[-21,-34],panico:[-26,-41],choro:[-15,-28],triste:[-17,-27],serio:[-23,-16],tenso:[-25,-14],duvida:s>0?[-35,-39]:[-19,-19]}[m];
   limb([[ex+s*13,br[0]],[ex-s*10,br[1]]],6,q.hair);
   if(m=='choro'){g.fillStyle='#9fdcf0';for(const k of[0,1]){const y=18+((o.t||0)*38+k*19)%38;g.beginPath();g.ellipse(ex+s*4,y+6,4.5,8,0,0,7);g.fill()}}
  }
@@ -85,7 +85,7 @@ function face(q,o){const m=o.em||'calma',lx=(o.look||0)*11,sd=q.st*1.3,bl=o.blin
  else if(m=='panico'){ell(mo,44,14,16,'#3a1010');ell(mo,53,8,5,'#b5493f');rect(mo-8,30,16,5,'#fff',2)}
  else if(m=='medo'){limb([[mo-12,42],[mo-4,36],[mo+2,42]],4.5,'#4a1c14');limb([[mo+2,42],[mo+7,37],[mo+13,43]],4.5,'#4a1c14')}
  else if(m=='choro'){g.fillStyle='#4a1717';g.beginPath();g.moveTo(mo-17,49);g.quadraticCurveTo(mo,24,mo+17,49);g.quadraticCurveTo(mo,42,mo-17,49);g.fill()}
- else if(m=='triste')limb([[mo-12,44],[mo,36],[mo+12,44]],4.5,'#4a1c14');else limb([[mo-12,38],[mo,45],[mo+12,38]],4.5,'#4a1c14');
+ else if(m=='tenso')limb([[mo-12,42],[mo+12,42]],5,'#4a1c14');else if(m=='duvida')limb([[mo-11,44],[mo+2,41],[mo+13,37]],4.5,'#4a1c14');else if(m=='triste')limb([[mo-12,44],[mo,36],[mo+12,44]],4.5,'#4a1c14');else limb([[mo-12,38],[mo,45],[mo+12,38]],4.5,'#4a1c14');
  if((m=='medo'||m=='panico')&&!o.nosweat){g.fillStyle='#bfe6f0';g.beginPath();g.ellipse(46+2*Math.sin(T),-28+((T*.7+sd)%1)*34,5,9,.2,0,7);g.fill()}}
 // arm poses: L/R = [cotovelo,mão]
 const PO={hips:0,boca:{L:[[-74,-236],[-14,-316]],R:[[74,-236],[16,-314]]},cabeca:{L:[[-92,-292],[-52,-366]],R:[[92,-292],[52,-366]]},aponta:{R:[[84,-288],[158,-318]]},abraco:{L:[[-96,-240],[-104,-196]],R:[[96,-240],[104,-196]]},frente:{L:[[-66,-230],[-10,-216]],R:[[66,-230],[14,-210]]}};
@@ -94,7 +94,7 @@ function P(x,y,s,q,o={}){at(x,y,s*q.h,()=>{g.scale(o.dir||1,1);const w=o.w||0,a=
  for(const k of[-1,1]){const f=sw*k*56,l=Math.max(0,Math.cos(a)*k)*30*w,kx=k*17+f*.45+12*w,c=k<0?shade(q.bot,.74):q.bot,bare=q.st==1;
   if(q.st!=3){limb([[k*17,-175+bob],[kx,-92]],37,c);limb([[kx,-92],[k*18+f,-18-l]],bare?22:31,bare?(k<0?q.sh:q.skin):c)}else limb([[k*18,-120],[k*20+f,-18-l]],22,q.sh);
   g.fillStyle='#f0ead8';g.beginPath();g.roundRect(k*18+f-16,-20-l,48,22,[10,16,5,5]);g.fill();rect(k*18+f-16,-5-l,48,8,q.st==3?'#5a3a2a':q.top,3)}
- const arm=k=>{const pp=k<0?po.L:po.R,sh=[k*44,-290+bob],re=[k*60-sw*k*18,-232+bob],rh=[k*50-sw*k*54,-176+bob],wg=pp?Math.sin(T*3.1+k)*3:0,e=pp?[lerp(re[0],pp[0][0],pk),lerp(re[1],pp[0][1]+br,pk)]:re,h=pp?[lerp(rh[0],pp[1][0]+wg,pk),lerp(rh[1],pp[1][1]+br+(o.pat&&k>0?Math.sin(T*7)*9:0),pk)]:rh;limb([sh,[lerp(sh[0],e[0],.55),lerp(sh[1],e[1],.55)]],28,k<0&&!pp?shade(q.top,.78):q.top);const sk=k<0&&!pp?q.sh:q.skin;limb([[lerp(sh[0],e[0],.5),lerp(sh[1],e[1],.5)],e],19,sk);limb([e,h],18,sk);circ(h[0],h[1],q.glove?17:13,q.glove||sk)};
+ const arm=k=>{const pp=k<0?po.L:po.R,sh=[k*44,-290+bob],re=[k*60-sw*k*18,-232+bob],rh=[k*50-sw*k*54,-176+bob],wg=pp?Math.sin(T*3.1+k)*3:0,e=pp?[lerp(re[0],pp[0][0],pk),lerp(re[1],pp[0][1]+br,pk)]:re,h=pp?[lerp(rh[0],pp[1][0]+wg,pk),lerp(rh[1],pp[1][1]+br+(o.pat&&k>0?Math.sin(T*7)*9:0),pk)]:rh;limb([sh,[lerp(sh[0],e[0],.55),lerp(sh[1],e[1],.55)]],28,k<0&&!pp?shade(q.top,.78):q.top);const sk=k<0&&!pp?q.sh:q.skin;limb([[lerp(sh[0],e[0],.5),lerp(sh[1],e[1],.5)],e],19,sk);limb([e,h],18,sk);circ(h[0],h[1],q.glove?17:13,q.glove||sk);if(o.held)o.held(k,h)};
  if(!po.L)arm(-1);if(!po.R&&o.pose!='x'){if(w)arm(1)}
  g.fillStyle=q.top;g.beginPath();g.moveTo(-50,-298+bob);g.quadraticCurveTo(0,-322+bob,50,-298+bob);
  if(q.st==3){g.quadraticCurveTo(38,-230,74,-88);g.lineTo(-74,-88);g.quadraticCurveTo(-38,-230,-50,-298+bob)}else{g.quadraticCurveTo(38,-225,46,-158+bob);g.lineTo(-46,-158+bob);g.quadraticCurveTo(-38,-225,-50,-298+bob)}g.fill();
