@@ -1,0 +1,35 @@
+# Guia da série (padrão aprovado pelo usuário na parte 3)
+
+## Situação
+- Partes 1, 2 e 3: aprovadas. Não refazer.
+- Parte 4 (Verdade ou engano?): roteiro escrito, esperando aprovação. Fecha Varginha e puxa a Operação Prato.
+- Depois: Operação Prato. O especial de Varginha (`ideias-especial-varginha.md`) só entra perto dela.
+
+## Ordem de trabalho
+1. Roteiro em formato de prompt, com tabela de cenas. Esperar aprovação.
+2. Narração (gasta créditos). Esperar aprovação.
+3. Animação de todas as cenas, trilha, render, conferência e envio do MP4.
+
+## Modelo de cada episódio
+1. Abertura de até 10 s com as partes mais chocantes do episódio anterior, usando o áudio original.
+2. Rebobina com "NÃO VIU A PARTE X? TÁ NO PERFIL".
+3. Frase forte que dá vontade de saber mais, depois o título.
+4. História rica em detalhes, com viradas, e falas curtas de personagens entre a narração.
+5. Gancho para o próximo episódio e uma pergunta diferente para comentar.
+
+## Animação
+- 2D feito só com código (HyperFrames, canvas). Sem vídeo de IA.
+- Cerca de 32 cenas em 2min20. Uma ideia visual por frase. Nenhuma cena parada.
+- Transições variadas, nunca a mesma três vezes seguidas. Sem piscadas rápidas.
+- Sentimento claro no rosto, no corpo, na luz e na música, sem exagero.
+- Letreiros grandes que cabem na caixa e não cobrem rostos. Legenda perto de y 1545.
+- Personagens e criatura com visual travado (`elenco/personagens.js`). Só gente nova é inventada.
+
+## Som
+- Voz sempre acima da música. Volume final perto de -14,5 LUFS.
+- Conferir o volume do MP4: o render já saiu mais baixo uma vez. Se acontecer, recolocar a trilha com ffmpeg, sem recodificar a imagem.
+
+## Fatos e respeito
+- Pesquisar antes. Cada versão tem dono ("segundo", "dizem", "teria").
+- Pessoas reais que morreram ou são vulneráveis: silhueta, sem rosto, sem deboche.
+- "DRAMATIZAÇÃO" nas falas encenadas.
