@@ -2,7 +2,7 @@
 
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
-- Parte 4 (Verdade ou engano?): roteiro escrito, esperando aprovação. Fecha Varginha e puxa a Operação Prato.
+- Parte 4 (Verdade ou engano?): roteiro aprovado; narração gravada, esperando aprovação. Depois vem a animação. Fecha Varginha e puxa a Operação Prato.
 - Depois: Operação Prato. O especial de Varginha (`ideias-especial-varginha.md`) só entra perto dela.
 
 ## Ordem de trabalho
