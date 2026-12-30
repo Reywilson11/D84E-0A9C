@@ -2,13 +2,14 @@
 
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
-- Parte 4 (Verdade ou engano?): roteiro aprovado; narração gravada, esperando aprovação. Depois vem a animação. Fecha Varginha e puxa a Operação Prato.
+- Parte 4 (Verdade ou engano?): roteiro aprovado, narração gravada, frames das 35 cenas enviados (`parte-4/frames`), esperando aprovação. Depois: animação e trilha. Fecha Varginha e puxa a Operação Prato.
 - Depois: Operação Prato. O especial de Varginha (`ideias-especial-varginha.md`) só entra perto dela.
 
 ## Ordem de trabalho
 1. Roteiro em formato de prompt, com tabela de cenas. Esperar aprovação.
 2. Narração (gasta créditos). Esperar aprovação.
-3. Animação de todas as cenas, trilha, render, conferência e envio do MP4.
+3. Frames de todas as cenas, numerados. Esperar aprovação.
+4. Animação de todas as cenas, trilha, render, conferência e envio do MP4.
 
 ## Modelo de cada episódio
 1. Abertura de até 10 s com as partes mais chocantes do episódio anterior, usando o áudio original.
