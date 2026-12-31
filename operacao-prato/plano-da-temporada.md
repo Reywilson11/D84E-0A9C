@@ -8,3 +8,10 @@ Cada episódio termina com um gancho que só o seguinte responde. Os fatos vêm 
 4. **O que ficou escondido.** Documentos que vazaram, o Arquivo Nacional, a entrevista de 1997, as fotos contestadas, as explicações de cada lado. Fecha a história e puxa o especial de Varginha.
 
 Cuidado no episódio 4: a morte do capitão é tratada com respeito, sem detalhes e sem teoria apresentada como fato.
+
+## Guardado para os próximos episódios
+- A médica contou duas mortes em outubro e uma anos depois, com causa dada como desconhecida (relato dela; os exames nunca apareceram).
+- Um casal contou que o cachorro ficou mudo depois da luz.
+- Manchetes da época: "Bicho sugador ataca mulheres e homens" (O Liberal, 8/10/1977) e "Vampiro interplanetário" (A Província do Pará, 19/11/1977).
+- O prefeito mandava dar café forte e foguete para o povo não dormir.
+- O capitão comparava o cuidado da luz com o cuidado dele ao chegar perto de aldeias indígenas (serve para o episódio 3).
