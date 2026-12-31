@@ -3,7 +3,7 @@
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
 - Parte 4 (Verdade ou engano?): vídeo entregue; o usuário mandou seguir para a próxima temporada.
-- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): roteiro e narração aprovados, frames das 47 cenas aprovados, vídeo pronto e enviado, esperando aprovação. Depois: roteiro da parte 3.
+- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): vídeo aprovado, virou o padrão da temporada ("continuando nesse padrão"). Não refazer. Parte 3 (O capitão): roteiro escrito, esperando aprovação. Depois: narração.
 - Depois dos 4: o especial de Varginha (`ideias-especial-varginha.md`).
 
 ## Ordem de trabalho
@@ -18,6 +18,10 @@
 3. Frase forte que dá vontade de saber mais, depois o título.
 4. História rica em detalhes, com viradas, e falas curtas de personagens entre a narração.
 5. Gancho para o próximo episódio e uma pergunta diferente para comentar.
+
+## Pedidos fixos do usuário
+- História em ordem cronológica.
+- Todo vídeo começa com o flashback da parte anterior.
 
 ## Animação
 - 2D feito só com código (HyperFrames, canvas). Sem vídeo de IA.
