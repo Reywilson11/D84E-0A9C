@@ -3,7 +3,7 @@
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
 - Parte 4 (Verdade ou engano?): vídeo entregue; o usuário mandou seguir para a próxima temporada.
-- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): vídeo aprovado, virou o padrão da temporada ("continuando nesse padrão"). Não refazer. Parte 3 (O capitão): roteiro aprovado, narração gravada em duas versões (completa 3min43 e curta de menos de 3 min para o YouTube Shorts), esperando o usuário escolher e aprovar. Depois: frames.
+- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): vídeo aprovado, virou o padrão da temporada ("continuando nesse padrão"). Não refazer. Por o vídeo ter ficado longo, a parte 3 foi dividida em duas e a temporada passou a ter 5 partes: 3 (O capitão, 2min14) e 4 (A coisa do rio, 2min04), com a narração das duas pronta, esperando aprovação; 5 (O que ficou escondido). Depois: frames da parte 3. Duração boa: entre 2min e 2min30.
 - Depois dos 4: o especial de Varginha (`ideias-especial-varginha.md`).
 
 ## Ordem de trabalho
