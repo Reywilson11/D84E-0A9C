@@ -6,7 +6,8 @@ i=head.index('function P(x,y,s,q,o={})');j=head.index('// ===== criatura v2');pp
 pp=pp.replace('if(q.st!=3){limb','if(q.st!=3&&!q.rb){limb').replace("q.st==3?'#5a3a2a':q.top","q.st==3?'#5a3a2a':q.rb?q.sh:q.top").replace("if(q.st==3){g.quadraticCurveTo(38","if(q.st==3||q.rb){g.quadraticCurveTo(38")
 pp=pp.replace('74,-88)','74,q.rl?-16:-88)').replace('g.lineTo(-74,-88)','g.lineTo(-74,q.rl?-16:-88)').replace('const sk=k<0&&!pp?q.sh:q.skin;','const sm=k<0&&!pp?q.sh:q.skin,sk=q.ls?(k<0&&!pp?shade(q.top,.78):q.top):sm;').replace("q.glove||sk);","q.glove||sm);")
 assert 'q.rl?-16' in pp and 'sm=k' in pp and '||sm)' in pp
-head=head[:i]+pp+head[j:];x="for(const s of[-1,1])ell(s*31+lx,26,12,7";assert x in head;head=head.replace(x,'if(!q.nb)'+x)
+head=head[:i]+pp+head[j:];y="((T+sd)%2.7)<.11";assert y in head;head=head.replace(y,"((T+sd+(parseInt(String(q.top).slice(1),16)||0)%27/10)%2.7)<.11")
+x="for(const s of[-1,1])ell(s*31+lx,26,12,7";assert x in head;head=head.replace(x,'if(!q.nb)'+x)
 head=re.sub(r'function banner\(t\)\{.*\n','function banner(t){}\n',head)
 K=[0,3.72,5.5,7.9,11.6,13.3,19.9,25.3,27.95,32.0,38.0,42.85,49.25,57.2,61.65,68.6,72.1,75.6,82.05,87.75,90.35,95.5,98.25,105.85,114.75,119.15,122.1,125.0,127.9,131.9,136.95,142.7,148.45,150.05,155.05,159.35,169.4,172.4,179];END=178.4
 CAP=[(.05,2.0,"Qualquer *buraquinho* no telhado..."),(2.5,3.68,"e a luz *entrava.*"),(3.9,5.45,"— *Eu não consigo* me mexer!"),(5.65,7.75,"Uma ilha inteira *parou de dormir.*"),(8.02,9.4,"E a *Força Aérea* foi lá,"),(9.52,10.4,"*sem farda,*"),(10.58,11.55,"descobrir *por quê.*"),

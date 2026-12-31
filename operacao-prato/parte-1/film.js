@@ -59,7 +59,7 @@ const LI={n:'LILIANE',skin:'#8f5b3a',sh:'#74452b',hair:'#1c1210',top:'#d9573a',t
 VA={n:'VALQUÍRIA',skin:'#9c6643',sh:'#7e4d30',hair:'#2a1711',top:'#efb84a',top2:'#c9822b',bot:'#6b4a78',st:1,h:.9,co:'#f6cc6c'},
 KA={n:'KÁTIA',skin:'#75472d',sh:'#5a3420',hair:'#120c0c',top:'#4fa79a',top2:'#2f7a70',bot:'#c9b58a',st:2,h:1.08,co:'#86d3c7'},
 MA={n:'MÃE',skin:'#8a5838',sh:'#6f4229',hair:'#3a2f2c',top:'#8c4a5e',top2:'#f0dcc0',bot:'#5b2f42',st:3,h:1.07,co:'#d99ab0'};
-function face(q,o){const m=o.em||'calma',lx=(o.look||0)*11,sd=q.st*1.3,bl=o.blink||(m!='panico'&&((T+sd)%2.7)<.11),hw=Math.sin(T*2.1+sd)*5+(o.wind||0)*-26,tk=o.talk||0;
+function face(q,o){const m=o.em||'calma',lx=(o.look||0)*11,sd=q.st*1.3,bl=o.blink||(m!='panico'&&((T+sd+(parseInt(String(q.top).slice(1),16)||0)%27/10)%2.7)<.11),hw=Math.sin(T*2.1+sd)*5+(o.wind||0)*-26,tk=o.talk||0;
  // cabelo de trás
  if(q.tras)q.tras(hw);
  if(q.st==0){g.fillStyle=q.hair;g.beginPath();g.moveTo(-60,-20);g.bezierCurveTo(-78,60,-72+hw,120,-58+hw,138);g.lineTo(52+hw,138);g.bezierCurveTo(74+hw*.6,100,70,30,60,-20);g.fill()}
