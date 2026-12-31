@@ -15,3 +15,7 @@ Cuidado no episódio 4: a morte do capitão é tratada com respeito, sem detalhe
 - Manchetes da época: "Bicho sugador ataca mulheres e homens" (O Liberal, 8/10/1977) e "Vampiro interplanetário" (A Província do Pará, 19/11/1977).
 - O prefeito mandava dar café forte e foguete para o povo não dormir.
 - O capitão comparava o cuidado da luz com o cuidado dele ao chegar perto de aldeias indígenas (serve para o episódio 3).
+- Um pesquisador contou que o sargento sugeriu deixar soldados de isca na praia para a luz atacar, e que o capitão proibiu (serve para o episódio 3).
+- O filho do sargento contou ter manipulado fotos no laboratório de casa (Wikipédia, sem fonte boa; checar para o episódio 4).
+- Jornalista contou que militares disparavam flashes nas costas da imprensa durante as vigílias.
+- Moradora contou que os militares confortavam o povo, dizendo para não se apavorar.
