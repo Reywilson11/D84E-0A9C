@@ -1,13 +1,13 @@
 # PROMPT: Operação Prato, Parte 3 (O capitão)
 
-Crie um vídeo vertical 9:16 (1080x1920, 30 fps, cerca de 3min25) em animação 2D vetorial, no HyperFrames, com as 50 cenas abaixo **na ordem e sem pular nenhuma**. Os tempos são estimados: o áudio aprovado manda, e cada corte cai junto com a fala.
+Crie um vídeo vertical 9:16 (1080x1920, 30 fps, cerca de 3min26) em animação 2D vetorial, no HyperFrames, com as 50 cenas abaixo **na ordem e sem pular nenhuma**. Os tempos são estimados: o áudio aprovado manda, e cada corte cai junto com a fala.
 
 ## Regras gerais
 - **Começo fixo da série:** flashback da parte 2 com o áudio original (até 10 s), fita rebobinando, aviso falado e escrito de que esta é a PARTE 3, e só então a história.
 - **Ordem cronológica:** novembro (as buscas, a luz azul, a Baía do Sol), as fotos, dezembro (o caçador e o rio), a ordem de parar, os anos seguintes.
 - **Estilo:** o mesmo das partes 1 e 2. 2D chapado, sombras suaves, grão leve, noite azul da Amazônia e laranja das fogueiras.
 - **Enredo:** ele só acredita vendo. A cada noite a coisa chega mais perto. Quando enfim tem um filme, perde tudo.
-- **Fio visual:** a distância. Longe, em volta, em cima, do outro lado do rio. E a caixa da câmera: fechada na praia, aberta no rio, trancada em Brasília.
+- **Fio visual:** a distância. Longe, em volta, em cima, do outro lado do rio. E a caixa da câmera: fechada na praia, aberta no rio, trancada no arquivo.
 - **Mundo vivo:** nenhuma cena parada.
 - **Emoção:** clara no rosto e no corpo, sem exagero. Respiros de humor antes dos sustos (a tampa de panela, o bonde, o cochilo na árvore).
 - **Transições:** corte seco, zoom in, zoom out, lateral, luz varrendo, foto revelando e, de novidade, **o círculo preto do disco que fecha a tela**. Nunca a mesma três vezes seguidas. Sem piscadas rápidas: a luz do disco cresce e diminui devagar.
@@ -80,10 +80,10 @@ Capitão, os três agentes (caderno, câmera, boné), moradores e a LUZ, iguais 
 | 44 | 2:57–3:01 | Auditório do quartel escuro; o projetor ilumina fileiras de quepes; na tela, a luz no rio | O filme do rio passou no quartel, pra uma sala cheia de oficiais. | Do projetor até a tela | Projetor, cochichos. Expectativa |
 | 45 | 3:01–3:03 | As luzes acendem, ninguém se olha. O comandante fecha a pasta; carimbo PARE, o mesmo do começo | Comandante: Acabou, capitão. É ordem. | Corte seco | Carimbo. Choque |
 | 46 | 3:03–3:07 | Ele bate continência, sozinho no pátio, chuva caindo no chapéu; atrás, os agentes desmontam a barraca | Ele queria continuar. Mas bateu continência... e obedeceu. | Zoom out lento | Piano, chuva. Dor calada |
-| 47 | 3:07–3:12 | Caixas de filme entram num avião; numa delas, um recibo com o nome dele riscado; o avião some na nuvem | Os filmes foram pra Brasília. Até os que ele comprou do próprio bolso. | Segue a caixa | Motor se afastando. Perda |
-| 48 | 3:12–3:14 | Anos passam no telefone: o aparelho muda, o cabelo dele fica grisalho, a pergunta é a mesma. Do outro lado, uma mão gira a chave de um arquivo | Capitão: Cadê os meus filmes? Voz: Tá guardado. | Vai e volta pelo fio do telefone | Chamada, chave girando. Vazio |
-| 49 | 3:14–3:20 | A gaveta trancada; por uma fresta escapa um fio de luz âmbar, e uma folha escorrega para fora. O fio forma PARTE 4 | Só que segredo guardado demais... um dia vaza. E isso é na parte quatro. | Mergulha na fresta | Papel deslizando, impacto. Gancho |
-| 50 | 3:20–3:25 | Praia vazia, a sombra redonda cobre a areia e um par de pegadas no meio é você. Botões CORRIA e FICAVA, e COMENTA AÍ | Agora me diz: se aquilo parasse em cima de você... você corria, ou ficava pra ver? | Zoom in, escurece no fim | Zumbido e última nota. Curiosidade |
+| 47 | 3:07–3:12 | Caixas de filme passam de mão em mão por um corredor comprido; numa delas, o recibo da compra dele; uma porta de ferro se fecha | Os filmes ficaram com a Aeronáutica. Até os que ele comprou do próprio bolso. | Segue a caixa | Passos se afastando, porta de ferro. Perda |
+| 48 | 3:12–3:15 | Anos passam no telefone: o aparelho muda, o cabelo dele fica grisalho, a pergunta é a mesma. Do outro lado, uma mão gira a chave de um arquivo | Capitão: Cadê os meus filmes? Voz: Tá guardado. | Vai e volta pelo fio do telefone | Chamada, chave girando. Vazio |
+| 49 | 3:15–3:20 | A gaveta trancada; por uma fresta escapa um fio de luz âmbar, e uma folha escorrega para fora. O fio forma PARTE 4 | Só que segredo guardado demais... um dia vaza. E isso é na parte quatro. | Mergulha na fresta | Papel deslizando, impacto. Gancho |
+| 50 | 3:20–3:26 | Praia vazia, a sombra redonda cobre a areia e um par de pegadas no meio é você. Botões CORRIA e FICAVA, e COMENTA AÍ | Agora me diz: se aquilo parasse em cima de você... você corria, ou ficava pra ver? | Zoom in, escurece no fim | Zumbido e última nota. Curiosidade |
 
 ## De onde vem cada informação
 - **Quase todo o episódio:** entrevista do capitão, já reformado, à Revista UFO, gravada em 1997 e reproduzida no portal Fenomenum. De lá vêm: a semana no mato e a pergunta do comandante; a brincadeira dos agentes; a luz azul "como solda" dando a volta; os homens do serviço secreto (SNI) atrasados e a resposta do bonde; o disco preto de uns 30 metros, o som de ar-condicionado e catraca, a luz amarela; a máquina guardada; as fotos que não saíam e a lanterna; mais de 500 fotos; o rapaz que caçava; as 10 horas na árvore; a bola de futebol americano de uns 100 metros; os 70 metros de distância e os 3 minutos; o filme visto no auditório; a ordem de parar; os filmes dele que não voltaram.
@@ -98,6 +98,7 @@ Capitão, os três agentes (caderno, câmera, boné), moradores e a LUZ, iguais 
 - **Nome do rio:** na entrevista está rio Jari; outras fontes dizem Guajará, perto de Belém. O vídeo diz só "o rio".
 - **Duração:** ele fala em quatro meses; os documentos mostram duas missões entre 20 de outubro e 5 de dezembro, e saídas avulsas depois. O vídeo não diz a duração.
 - **Quem mandou parar:** ele diz que a ordem veio da Aeronáutica e que não sabia o motivo. O vídeo mostra a ordem, sem acusar ninguém.
+- **Onde os filmes pararam:** na entrevista ele diz que o material ficou em Belém e que o Ministério tomou até os rolos comprados por ele; outras fontes falam em Brasília. O vídeo diz só que ficaram com a Aeronáutica.
 - **Memória:** ele contou tudo isso vinte anos depois. Por isso a cena 27 avisa.
 
 As falas do Comandante, do Capitão, dos Agentes, dos homens do serviço secreto, do Caçador e da voz ao telefone são dramatizações.
