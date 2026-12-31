@@ -6,6 +6,8 @@ a=open(S+'op1/a.js').read();b=open(S+'op1/b.js').read();i=a.index('const S5=[');
 def pega(src,n,m):
     x=src.index(f'\n// {n} ')+1;x=src.index('\n',x)+1;e=src.index(f'\n// {m} ',x);r=src[x:e].strip().rstrip(',');return r
 O=''
+head="for(const m of['arc','ellipse']){const f=CanvasRenderingContext2D.prototype[m];CanvasRenderingContext2D.prototype[m]=m=='arc'?function(x,y,r,...a){return f.call(this,x,y,Math.max(0,r),...a)}:function(x,y,r,q,...a){return f.call(this,x,y,Math.max(0,r),Math.max(0,q),...a)}}\n"+head
+x="else if(ty=='fade')";assert tail.count(x)==1;tail=tail.replace(x,"else if(ty=='foto'){const c=eio(cl(k/.4)),r=eio(cl((k-.35)/.65));if(k<.42){paint(A,j,t);put(A,1,1)}else{paint(B,j+1,t);put(B,1.06-.06*r,1)}G.fillStyle=`rgba(236,218,190,${k<.42?c:1-r})`;G.fillRect(0,0,W,H)}"+x)
 x="else if(m=='tenso')limb([[mo-12,42]";assert x in head;head=head.replace(x,"else if(m=='tenso'||m=='serio')limb([[mo-12,42]")
 for nm,src,n,m in(('O2',sc,2,3),('O3',sc,3,4),('O37',b,37,38)):
     r=pega(src,n,m)
