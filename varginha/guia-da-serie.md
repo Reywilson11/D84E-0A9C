@@ -3,7 +3,7 @@
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
 - Parte 4 (Verdade ou engano?): vídeo entregue; o usuário mandou seguir para a próxima temporada.
-- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): roteiro escrito, esperando aprovação.
+- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): roteiro aprovado, narração gravada, esperando aprovação. Depois: frames.
 - Depois dos 4: o especial de Varginha (`ideias-especial-varginha.md`).
 
 ## Ordem de trabalho
