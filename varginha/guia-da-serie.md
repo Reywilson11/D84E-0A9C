@@ -2,8 +2,9 @@
 
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
-- Parte 4 (Verdade ou engano?): roteiro, narração e frames aprovados. Animação e trilha prontas, vídeo enviado, esperando aprovação. Fecha Varginha e puxa a Operação Prato.
-- Depois: Operação Prato. O especial de Varginha (`ideias-especial-varginha.md`) só entra perto dela.
+- Parte 4 (Verdade ou engano?): vídeo entregue; o usuário mandou seguir para a próxima temporada.
+- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): roteiro escrito, esperando aprovação.
+- Depois dos 4: o especial de Varginha (`ideias-especial-varginha.md`).
 
 ## Ordem de trabalho
 1. Roteiro em formato de prompt, com tabela de cenas. Esperar aprovação.
