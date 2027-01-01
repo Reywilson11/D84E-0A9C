@@ -3,7 +3,7 @@
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
 - Parte 4 (Verdade ou engano?): vídeo entregue; o usuário mandou seguir para a próxima temporada.
-- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): vídeo aprovado, virou o padrão da temporada ("continuando nesse padrão"). Não refazer. Por o vídeo ter ficado longo, a parte 3 foi dividida em duas e a temporada passou a ter 5 partes: 3 (O capitão, 2min14) e 4 (A coisa do rio, 2min04), com a narração das duas aprovada; frames da parte 3 aprovados e vídeo da parte 3 entregue, aguardando avaliação; 5 (O que ficou escondido). Próximo: frames da parte 4. Duração boa: entre 2min e 2min30.
+- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): vídeo aprovado, virou o padrão da temporada ("continuando nesse padrão"). Não refazer. Por o vídeo ter ficado longo, a parte 3 foi dividida em duas e a temporada passou a ter 5 partes: 3 (O capitão, 2min14) e 4 (A coisa do rio, 2min04), com a narração das duas aprovada; frames da parte 3 aprovados e vídeo da parte 3 aprovado (não refazer); parte 4 com final novo no roteiro, aguardando aprovação para gravar as falas do fim; 5 (O que ficou escondido). Próximo: frames da parte 4. Duração boa: entre 2min e 2min30.
 - Depois dos 4: o especial de Varginha (`ideias-especial-varginha.md`).
 
 ## Ordem de trabalho
@@ -17,7 +17,7 @@
 2. Rebobina com "NÃO VIU A PARTE X? TÁ NO PERFIL". Em seguida, aviso falado e escrito: "Essa é a parte X" (pedido do usuário, vale para todas as partes).
 3. Frase forte que dá vontade de saber mais, depois o título.
 4. História rica em detalhes, com viradas, e falas curtas de personagens entre a narração.
-5. Gancho para o próximo episódio e uma pergunta diferente para comentar.
+5. Gancho para o próximo episódio e um final de comentário FEITO SOB MEDIDA (pedido do usuário depois da parte 3 da Operação Prato): a pergunta nasce de como aquele vídeo termina, usa um objeto ou personagem da última cena e muda de formato a cada vídeo. Não repetir a fórmula "Agora me diz: se fosse você, A ou B?" com dois botões e placa COMENTA AÍ. Já usados: escolha entre dois botões (Operação Prato 1, 2 e 3; Varginha 4), telefone que toca para quem assiste com balão vazio (Operação Prato 4).
 
 ## Pedidos fixos do usuário
 - História em ordem cronológica.
