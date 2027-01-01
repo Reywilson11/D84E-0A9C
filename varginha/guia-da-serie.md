@@ -3,7 +3,7 @@
 ## Situação
 - Partes 1, 2 e 3: aprovadas. Não refazer.
 - Parte 4 (Verdade ou engano?): vídeo entregue; o usuário mandou seguir para a próxima temporada.
-- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): vídeo aprovado, virou o padrão da temporada ("continuando nesse padrão"). Não refazer. Por o vídeo ter ficado longo, a parte 3 foi dividida em duas e a temporada passou a ter 5 partes: 3 (O capitão, 2min14) e 4 (A coisa do rio, 2min04), com a narração das duas aprovada; frames da parte 3 aprovados e vídeo da parte 3 aprovado (não refazer); parte 4 com final novo no roteiro, narração aprovada, frames aprovados, vídeo aprovado (não refazer; elogiou o final sob medida); 5 (O que ficou escondido): roteiro em formato de prompt entregue, aguardando aprovação. Próximo: narração da parte 5 (só depois de aprovar). Pedido do usuário a partir da parte 4: misturar transições com cara de 3D (mergulho no rosto, câmera andando para um lado só com fundo em camadas, cubo, carta, portas, água). Código em `../operacao-prato/parte-4/prof.js`. Não usar portas em cima de rosto. Duração boa: entre 2min e 2min30.
+- **Agora: Operação Prato, 4 episódios** (`../operacao-prato/plano-da-temporada.md`). Parte 1 (A ilha que não dormia): vídeo aprovado. Não refazer. Parte 2 (Os homens da câmera): vídeo aprovado, virou o padrão da temporada ("continuando nesse padrão"). Não refazer. Por o vídeo ter ficado longo, a parte 3 foi dividida em duas e a temporada passou a ter 5 partes: 3 (O capitão, 2min14) e 4 (A coisa do rio, 2min04), com a narração das duas aprovada; frames da parte 3 aprovados e vídeo da parte 3 aprovado (não refazer); parte 4 com final novo no roteiro, narração aprovada, frames aprovados, vídeo aprovado (não refazer; elogiou o final sob medida); 5 (O que ficou escondido): roteiro aprovado e encurtado para caber em 2min; narração entregue, aguardando aprovação. Próximo: frames da parte 5 (só depois de aprovar a narração). Pedido do usuário a partir da parte 4: misturar transições com cara de 3D (mergulho no rosto, câmera andando para um lado só com fundo em camadas, cubo, carta, portas, água). Código em `../operacao-prato/parte-4/prof.js`. Não usar portas em cima de rosto. Duração: no máximo 2min, o ideal é entre 1min30 e 2min (pedido do usuário na parte 5; vale daqui para a frente).
 - Depois dos 4: o especial de Varginha (`ideias-especial-varginha.md`).
 
 ## Ordem de trabalho
@@ -25,7 +25,7 @@
 
 ## Animação
 - 2D feito só com código (HyperFrames, canvas). Sem vídeo de IA.
-- Cerca de 32 cenas em 2min20. Uma ideia visual por frase. Nenhuma cena parada.
+- De 24 a 29 cenas em até 2min. Uma ideia visual por frase. Nenhuma cena parada.
 - Transições variadas, nunca a mesma três vezes seguidas. Sem piscadas rápidas.
 - Sentimento claro no rosto, no corpo, na luz e na música, sem exagero.
 - Letreiros grandes que cabem na caixa e não cobrem rostos. Legenda perto de y 1545.
