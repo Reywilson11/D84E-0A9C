@@ -4,7 +4,7 @@ i=F.index('const NS=S5.length');head,tail=F[:i],F[i:]
 assert head.count('const S5=[')==1;head=head.replace('const S5=[','const S4=[')
 head,n=re.subn(r'const MOV=\[\[.*?\]\];','const MOV='+(open('mov.json').read() if os.path.exists('mov.json') else '[]')+';',head,flags=re.S);assert n==1
 assert "m=='choro'?-3:9" in head;head=head.replace("m=='choro'?-3:9","m=='choro'||o.ri?-3:9")
-K=[0,3.55,6.25,7.6,10.55,12.9,15.08,16.5,18.92,23.69,27.1,31.84,33.58,35.38,41.3,45.25,51.64,56.28,60.44,68.62,74.49,79.77,83.18,89.28,97.0,99.69,104.35,112.5,121];END=119.5;N=28
+K=[0,3.55,6.25,7.6,10.55,12.9,15.08,16.5,18.92,23.69,27.1,31.84,33.58,35.38,41.3,45.25,48.72,51.64,56.28,60.44,64.68,68.62,72.0,74.49,79.77,83.18,86.28,89.28,97.0,99.69,104.35,107.7,112.5,121];END=119.5;N=33
 assert len(K)==N+1
 def r(x,y):
     global tail;assert re.search(x,tail,re.S),x;tail=re.sub(x,lambda m:y,tail,count=1,flags=re.S)
