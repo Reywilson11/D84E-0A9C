@@ -20,6 +20,8 @@ TR=json.load(open('tr.json')) if os.path.exists('tr.json') else [['cut']]*32
 assert len(TR)==32
 r(r'const TR=.*?;\n','const TR='+json.dumps(TR)+';\n')
 r(r'const CAP=.*?\]\];\n','const CAP='+json.dumps(CAP,ensure_ascii=False)+';\n')
+x="else if(ty=='iris')";assert tail.count(x)==1
+tail=tail.replace(x,"else if(ty=='disco'){const q=k<.5;paint(A,q?j:j+1,t);put(A,1,1);const r=q?eio(k*2)*1500:lerp(1500,122,eio(k*2-1));G.fillStyle='#020507';G.beginPath();G.arc(540,q?lerp(-300,560,eio(k*2)):552,r,0,7);G.fill();G.strokeStyle='rgba(150,185,200,.35)';G.lineWidth=8;G.stroke()}"+x)
 o=S+'hf/op3/';os.makedirs(o,exist_ok=True)
 if not os.path.exists(o+'assets'):shutil.copytree(S+'hf/op2/assets',o+'assets',ignore=shutil.ignore_patterns('*.wav'))
 for x in('hyperframes.json','meta.json','package.json'):shutil.copy(S+'hf/op2/'+x,o)
