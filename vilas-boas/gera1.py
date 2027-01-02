@@ -1,7 +1,7 @@
 # (cenário, fala, câmera, passagem, som, duração fixa ou None)
 C=[
 ("Tela preta. Um farol de trator aceso, sozinho, no meio da roça. Ele falha... e apaga","O motor morreu. O farol apagou.","Batida de câmera por frase","corte seco","Motor engasga e para. Susto",None),
-("Botas correndo na terra arada. Uma mão de luva cinza entra na tela e fecha no braço dele","Antônio: Me solta! Me solta!","Corre atrás dele, na altura do chão","soco de câmera","Respiração, tecido puxado. Pânico",None),
+("Antônio no campo, tentando fugir. Uma mão de luva cinza entra na tela e fecha no braço dele","Antônio: Me solta! Me solta!","Corre atrás dele, na altura do chão","soco de câmera","Respiração, tecido puxado. Pânico",None),
 ("Visto de longe: uma luz vermelha enorme no campo e quatro vultos levando um homem até ela","E quatro figuras levaram ele... pra dentro da luz.","Afasta rápido, ele fica pequeno","a luz engole a tela","Grave subindo e corte. Desamparo",None),
 ("Calendário de parede gira para trás: 1996, 1977, 1957","Isso foi quase quarenta anos antes de Varginha.","Páginas voam na direção de quem assiste","vira como carta","Folhas rápidas, sino. Curiosidade",None),
 ("PARTE 1 pintado na lateral de um trator parado, com poeira caindo","Essa é a parte um.","Anda de lado pela lataria","varrida lateral","Metal batendo",None),
@@ -10,7 +10,7 @@ C=[
 ("Mapa antigo: Brasil, Minas Gerais, e a ponta perto de São Paulo. Uma luzinha acende: SÃO FRANCISCO DE SALES, 1957","Minas Gerais, mil novecentos e cinquenta e sete.","Voa pelo mapa até a luzinha","mergulho no mapa","Viola de leve. Calma",None),
 ("Casa de fazenda no fim da tarde, mesa cheia, irmãos rindo. Antônio limpa a mão de graxa e sorri","Antônio tinha vinte e três anos. Família grande, todo mundo na roça.","Anda de lado pela varanda, com a mesa em camadas","varrida lateral em camadas","Pratos, risadas. Carinho",None),
 ("O dia vira noite sobre o trator: o sol desce, a lua sobe, e a máquina continua andando","De dia, o trator era dos empregados. De noite... era dele.","O céu gira por trás do trator","céu girando","Motor ritmado. Sossego",None),
-("5 DE OUTUBRO, 23H. Quarto escuro, dois irmãos voltando da festa. Um risco branco entra pela veneziana","Cinco de outubro. Ele e o irmão iam dormir... e uma luz entrou pela janela.","Aproxima da fresta da janela","mergulho na fresta","Grilos param um por um. Estranheza",None),
+("5 DE OUTUBRO, 23H. Quarto escuro, dois irmãos se preparando para dormir. Um risco branco entra pela veneziana","Cinco de outubro. Ele e o irmão iam dormir... e uma luz entrou pela janela.","Aproxima da fresta da janela","mergulho na fresta","Grilos param um por um. Estranheza",None),
 ("Os dois colados na janela; as listras de luz correm pelos rostos deles","Antônio: Que claridade é essa?","Plano fechado nos dois, respirando","corte seco","Sussurro, madeira rangendo. Medo",None),
 ("A luz sobe para o telhado e desce em dezenas de fios pelos vãos das telhas; eles se encolhem","Ela passou pro telhado... e entrou pelos vãos das telhas.","Gira e olha para cima, com os fios em 3D","cubo","Zumbido passando por cima. Pavor",None),
 ("Tudo apaga. Os dois no escuro, só os olhos abertos. Uma plaquinha: 1ª NOITE","Depois sumiu.","Parada tensa, quase imóvel","corte seco","Silêncio total",None),
@@ -29,21 +29,22 @@ C=[
 ("Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2","Na parte dois, a gente entra com ele. Segundo ele, foram mais de quatro horas lá dentro.","Anda até a porta que abre","tudo apaga","Sopro de ar, nota aguda, corte",None),
 ]
 import re
+K=[0, 2.97, 5.14, 9.18, 12.4, 14.24, 19.14, 20.84, 24.25, 29.15, 34.22, 39.66, 41.58, 45.74, 47.34, 53.2, 57.26, 60.16, 65.93, 69.56, 74.57, 78.41, 80.99, 85.43, 88.75, 93.7, 100.08, 107.8] # tempos reais, tirados da narração
 t=0;rows=[]
-f=lambda s:f"{int(s//60)}:{int(s%60):02d}"
+f=lambda s:f"{int(s//60)}:{s%60:04.1f}".replace(".",",")
 W=0
 for i,(c,v,k,p,s,d) in enumerate(C,1):
     n=0 if v[0]=='(' else len(re.sub(r'^(Antônio): ','',v).split()); W+=n
-    d=d or max(1.6,n/2.45+.55)
+    t=K[i-1];d=K[i]-t
     rows.append(f"| {i} | {f(t)}–{f(t+d)} | {c} | {v} | {k}. **Passagem:** {p} | {s} |"); t+=d
 print(len(C),W,f(t))
 M=f'''# PROMPT: O homem que foi levado, Parte 1 (A terceira noite)
 
-Vídeo vertical 9:16 (1080x1920, 30 fps, no máximo 2min) em animação 2D vetorial, no HyperFrames, com as {len(C)} cenas abaixo **na ordem e sem pular nenhuma**. O áudio manda: cada corte cai junto com a fala.
+Vídeo vertical 9:16 (1080x1920, 30 fps, 1min48) em animação 2D vetorial, no HyperFrames, com as {len(C)} cenas abaixo **na ordem e sem pular nenhuma**. O áudio manda: cada corte cai junto com a fala.
 
 ## Guia rápido para o editor
 - **Formato:** 1080x1920, 30 fps, MP4 H.264, som AAC, até uns 22 MB. Vídeo inteiro, sem dividir.
-- **Tempo:** a coluna Tempo é estimada (total perto de {f(t)}). Os tempos reais entram depois da narração.
+- **Tempo:** a coluna Tempo é a real, medida na narração aprovada (total {f(t)}).
 - **Ordem de montagem:** 1) narração; 2) cenas em cima da fala; 3) letreiros; 4) legendas; 5) efeitos; 6) música por último.
 - **Volume:** voz uns 9 dB acima da música; final perto de -14,5 LUFS.
 - **Áreas seguras:** legenda perto de y 1545. Nada importante nos 250 px de cima, nos 320 px de baixo nem nos 130 px da direita.
