@@ -11,7 +11,7 @@ C=[
 ("Casa de fazenda no fim da tarde, mesa cheia, irmãos rindo. Antônio limpa a mão de graxa e sorri","Antônio tinha vinte e três anos. Família grande, todo mundo na roça.","Anda de lado pela varanda, com a mesa em camadas","varrida lateral em camadas","Pratos, risadas. Carinho",None),
 ("O dia vira noite sobre o trator: o sol desce, a lua sobe, e a máquina continua andando","De dia, o trator era dos empregados. De noite... era dele.","O céu gira por trás do trator","céu girando","Motor ritmado. Sossego",None),
 ("5 DE OUTUBRO, 23H. Quarto escuro, dois irmãos voltando da festa. Um risco branco entra pela veneziana","Cinco de outubro. Ele e o irmão iam dormir... e uma luz entrou pela janela.","Aproxima da fresta da janela","mergulho na fresta","Grilos param um por um. Estranheza",None),
-("Os dois colados na janela; as listras de luz correm pelos rostos deles","Irmão: Que claridade é essa?","Plano fechado nos dois, respirando","corte seco","Sussurro, madeira rangendo. Medo",None),
+("Os dois colados na janela; as listras de luz correm pelos rostos deles","Antônio: Que claridade é essa?","Plano fechado nos dois, respirando","corte seco","Sussurro, madeira rangendo. Medo",None),
 ("A luz sobe para o telhado e desce em dezenas de fios pelos vãos das telhas; eles se encolhem","Ela passou pro telhado... e entrou pelos vãos das telhas.","Gira e olha para cima, com os fios em 3D","cubo","Zumbido passando por cima. Pavor",None),
 ("Tudo apaga. Os dois no escuro, só os olhos abertos. Uma plaquinha: 1ª NOITE","Depois sumiu.","Parada tensa, quase imóvel","corte seco","Silêncio total",None),
 ("14 DE OUTUBRO. Trator na roça, outro irmão ao lado. Na ponta do campo, uma bola vermelha acende","Nove dias depois, no trator, com outro irmão. Uma luz vermelha, na ponta do campo.","Anda de lado com o trator; a bola cresce no fundo","varrida lateral em camadas","Motor e nota aguda. Alerta",None),
@@ -33,7 +33,7 @@ t=0;rows=[]
 f=lambda s:f"{int(s//60)}:{int(s%60):02d}"
 W=0
 for i,(c,v,k,p,s,d) in enumerate(C,1):
-    n=0 if v[0]=='(' else len(re.sub(r'^(Antônio|Irmão): ','',v).split()); W+=n
+    n=0 if v[0]=='(' else len(re.sub(r'^(Antônio): ','',v).split()); W+=n
     d=d or max(1.6,n/2.45+.55)
     rows.append(f"| {i} | {f(t)}–{f(t+d)} | {c} | {v} | {k}. **Passagem:** {p} | {s} |"); t+=d
 print(len(C),W,f(t))
@@ -85,8 +85,7 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | Quem | Jeito de falar |
 |---|---|
 | Narrador | o mesmo da série. Calmo na família, baixo na janela, apertado na terceira noite |
-| Antônio | rapaz da roça, 23 anos. Cena 2 em pânico; cena 22 implorando para o motor |
-| Irmão | rapaz, sussurrando assustado |
+| Antônio | rapaz da roça, 23 anos. Cena 2 em pânico; cena 12 sussurrando com medo; cena 22 implorando para o motor |
 
 ### Música por trecho
 | Cenas | Clima |

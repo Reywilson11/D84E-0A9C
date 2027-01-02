@@ -46,8 +46,7 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | Quem | Jeito de falar |
 |---|---|
 | Narrador | o mesmo da série. Calmo na família, baixo na janela, apertado na terceira noite |
-| Antônio | rapaz da roça, 23 anos. Cena 2 em pânico; cena 22 implorando para o motor |
-| Irmão | rapaz, sussurrando assustado |
+| Antônio | rapaz da roça, 23 anos. Cena 2 em pânico; cena 12 sussurrando com medo; cena 22 implorando para o motor |
 
 ### Música por trecho
 | Cenas | Clima |
@@ -88,7 +87,7 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 9 | 0:26–0:32 | Casa de fazenda no fim da tarde, mesa cheia, irmãos rindo. Antônio limpa a mão de graxa e sorri | Antônio tinha vinte e três anos. Família grande, todo mundo na roça. | Anda de lado pela varanda, com a mesa em camadas. **Passagem:** varrida lateral em camadas | Pratos, risadas. Carinho |
 | 10 | 0:32–0:37 | O dia vira noite sobre o trator: o sol desce, a lua sobe, e a máquina continua andando | De dia, o trator era dos empregados. De noite... era dele. | O céu gira por trás do trator. **Passagem:** céu girando | Motor ritmado. Sossego |
 | 11 | 0:37–0:44 | 5 DE OUTUBRO, 23H. Quarto escuro, dois irmãos voltando da festa. Um risco branco entra pela veneziana | Cinco de outubro. Ele e o irmão iam dormir... e uma luz entrou pela janela. | Aproxima da fresta da janela. **Passagem:** mergulho na fresta | Grilos param um por um. Estranheza |
-| 12 | 0:44–0:46 | Os dois colados na janela; as listras de luz correm pelos rostos deles | Irmão: Que claridade é essa? | Plano fechado nos dois, respirando. **Passagem:** corte seco | Sussurro, madeira rangendo. Medo |
+| 12 | 0:44–0:46 | Os dois colados na janela; as listras de luz correm pelos rostos deles | Antônio: Que claridade é essa? | Plano fechado nos dois, respirando. **Passagem:** corte seco | Sussurro, madeira rangendo. Medo |
 | 13 | 0:46–0:50 | A luz sobe para o telhado e desce em dezenas de fios pelos vãos das telhas; eles se encolhem | Ela passou pro telhado... e entrou pelos vãos das telhas. | Gira e olha para cima, com os fios em 3D. **Passagem:** cubo | Zumbido passando por cima. Pavor |
 | 14 | 0:50–0:52 | Tudo apaga. Os dois no escuro, só os olhos abertos. Uma plaquinha: 1ª NOITE | Depois sumiu. | Parada tensa, quase imóvel. **Passagem:** corte seco | Silêncio total |
 | 15 | 0:52–0:59 | 14 DE OUTUBRO. Trator na roça, outro irmão ao lado. Na ponta do campo, uma bola vermelha acende | Nove dias depois, no trator, com outro irmão. Uma luz vermelha, na ponta do campo. | Anda de lado com o trator; a bola cresce no fundo. **Passagem:** varrida lateral em camadas | Motor e nota aguda. Alerta |
