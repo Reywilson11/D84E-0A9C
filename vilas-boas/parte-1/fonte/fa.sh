@@ -1,0 +1,1 @@
+cd /tmp/claude-0/s/691884781064/scratchpad/hf; o=$1; shift; d=$(mktemp -d); node shot4.js $PWD/vb1 $d "$@"; ffmpeg -v error -y -framerate 1 -pattern_type glob -i "$d/*.jpg" -vf "scale=460:-1,tile=4x2:padding=6" -frames:v 1 o/$o.jpg
