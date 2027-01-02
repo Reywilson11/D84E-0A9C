@@ -25,11 +25,11 @@ C=[
 ("Ele pula e corre. Uma figura de macacão cinza e capacete, bem menor que ele, segura seu braço","Ele correu. Uma figura baixinha, de capacete, agarrou o braço dele.","Anda de lado com ele e para de uma vez","soco de câmera","Botas, puxão. Pânico",None),
 ("Ele empurra e a figura cai. Atrás dele, mais três saem da luz. Os quatro erguem Antônio do chão","Ele derrubou a primeira. Aí vieram mais três.","Gira em volta da luta","porta que fecha em sombra","Tecido, grunhidos estranhos. Luta perdida",None),
 ("Uma escadinha balança. A mão dele segura o corrimão; os dedos soltam, um por um. A porta fecha e some no metal liso","Ele segurou na escada o quanto deu. E a porta... fechou.","Mergulha na mão e recua até a nave inteira","mergulho 3D no metal","Porta pesada. Depois, nada",None),
-("O metal da nave vira espelho. Nele aparecem o trator apagado e um rosto sem olhos nem boca: o de quem assiste. Letreiro: 1 EMOJI","Agora é você ali, no meio da roça. Qual a sua cara nessa hora? Comenta só o emoji.","Chega perto do reflexo; o rosto vai trocando de expressão","o metal apaga","Coração e vento. Convite",None),
+("Espelho no metal da nave, com um rosto em branco. Duas fotos caem na mesa: 1ª NOITE e 2ª NOITE. Antônio, de costas, volta sozinho para o trator. O espelho de novo: VOCÊ VOLTAVA? A tela se divide em duas: VOLTAVA 💪 e NEM PAGANDO 😱 (alguém escondido na coberta). Uma caixa de comentário troca um emoji pelo outro","Agora responde sem mentir. Ele já tinha visto a luz duas vezes... e voltou pra roça, sozinho. Você voltava? Se voltava, comenta o bracinho forte. Se nem pagando... comenta a carinha de medo. Quero ver quem tem coragem.","Uma batida de câmera a cada frase; a metade escolhida acende e a outra escurece","círculo que abre","Solidão, um silêncio na pergunta, ritmo de desafio no fim",None),
 ("Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2","Na parte dois, a gente entra com ele. Segundo ele, foram mais de quatro horas lá dentro.","Anda até a porta que abre","tudo apaga","Sopro de ar, nota aguda, corte",None),
 ]
 import re
-K=[0, 2.97, 5.14, 9.18, 12.4, 14.24, 19.14, 20.84, 24.25, 29.15, 34.22, 39.66, 41.58, 45.74, 47.34, 53.2, 57.26, 60.16, 65.93, 69.56, 74.57, 78.41, 80.99, 85.43, 88.75, 93.7, 100.08, 107.8] # tempos reais, tirados da narração
+K=[0, 2.97, 5.14, 9.18, 12.4, 14.24, 19.14, 20.84, 24.25, 29.15, 34.22, 39.66, 41.58, 45.74, 47.34, 53.2, 57.26, 60.16, 65.93, 69.56, 74.57, 78.41, 80.99, 85.43, 88.75, 93.7, 109.75, 117.5] # tempos reais, tirados da narração
 t=0;rows=[]
 f=lambda s:f"{int(s//60)}:{s%60:04.1f}".replace(".",",")
 W=0
@@ -40,7 +40,7 @@ for i,(c,v,k,p,s,d) in enumerate(C,1):
 print(len(C),W,f(t))
 M=f'''# PROMPT: O homem que foi levado, Parte 1 (A terceira noite)
 
-Vídeo vertical 9:16 (1080x1920, 30 fps, 1min48) em animação 2D vetorial, no HyperFrames, com as {len(C)} cenas abaixo **na ordem e sem pular nenhuma**. O áudio manda: cada corte cai junto com a fala.
+Vídeo vertical 9:16 (1080x1920, 30 fps, 1min57) em animação 2D vetorial, no HyperFrames, com as {len(C)} cenas abaixo **na ordem e sem pular nenhuma**. O áudio manda: cada corte cai junto com a fala.
 
 ## Guia rápido para o editor
 - **Formato:** 1080x1920, 30 fps, MP4 H.264, som AAC, até uns 22 MB. Vídeo inteiro, sem dividir.
@@ -79,7 +79,7 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 15 | 14 DE OUTUBRO |
 | 18 | 16 DE OUTUBRO, 1H |
 | 20 | 50 METROS |
-| 26 | 1 EMOJI |
+| 26 | SEM MENTIR, 1ª NOITE, 2ª NOITE, SOZINHO, VOCÊ VOLTAVA?, VOLTAVA 💪, NEM PAGANDO 😱, COMENTA: |
 | 27 | PARTE 2 |
 
 ### Vozes
@@ -97,7 +97,8 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 15 a 17 | ritmo de corrida que morre de repente |
 | 18 a 21 | uma nota só, subindo |
 | 22 a 25 | percussão seca, coração, até a porta bater |
-| 26 e 27 | silêncio, vento e um sopro de ar |
+| 26 | vento, uma parada na pergunta e ritmo de desafio |
+| 27 | zumbido e um sopro de ar |
 
 ## Regras gerais
 - **Estilo:** o mesmo da série. Nenhuma cena parada; emoção clara no rosto e no corpo.

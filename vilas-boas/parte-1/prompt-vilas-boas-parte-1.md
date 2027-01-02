@@ -1,10 +1,10 @@
 # PROMPT: O homem que foi levado, Parte 1 (A terceira noite)
 
-Vídeo vertical 9:16 (1080x1920, 30 fps, 1min48) em animação 2D vetorial, no HyperFrames, com as 27 cenas abaixo **na ordem e sem pular nenhuma**. O áudio manda: cada corte cai junto com a fala.
+Vídeo vertical 9:16 (1080x1920, 30 fps, 1min57) em animação 2D vetorial, no HyperFrames, com as 27 cenas abaixo **na ordem e sem pular nenhuma**. O áudio manda: cada corte cai junto com a fala.
 
 ## Guia rápido para o editor
 - **Formato:** 1080x1920, 30 fps, MP4 H.264, som AAC, até uns 22 MB. Vídeo inteiro, sem dividir.
-- **Tempo:** a coluna Tempo é a real, medida na narração aprovada (total 1:47,8).
+- **Tempo:** a coluna Tempo é a real, medida na narração aprovada (total 1:57,5).
 - **Ordem de montagem:** 1) narração; 2) cenas em cima da fala; 3) letreiros; 4) legendas; 5) efeitos; 6) música por último.
 - **Volume:** voz uns 9 dB acima da música; final perto de -14,5 LUFS.
 - **Áreas seguras:** legenda perto de y 1545. Nada importante nos 250 px de cima, nos 320 px de baixo nem nos 130 px da direita.
@@ -39,7 +39,7 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 15 | 14 DE OUTUBRO |
 | 18 | 16 DE OUTUBRO, 1H |
 | 20 | 50 METROS |
-| 26 | 1 EMOJI |
+| 26 | SEM MENTIR, 1ª NOITE, 2ª NOITE, SOZINHO, VOCÊ VOLTAVA?, VOLTAVA 💪, NEM PAGANDO 😱, COMENTA: |
 | 27 | PARTE 2 |
 
 ### Vozes
@@ -57,7 +57,8 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 15 a 17 | ritmo de corrida que morre de repente |
 | 18 a 21 | uma nota só, subindo |
 | 22 a 25 | percussão seca, coração, até a porta bater |
-| 26 e 27 | silêncio, vento e um sopro de ar |
+| 26 | vento, uma parada na pergunta e ritmo de desafio |
+| 27 | zumbido e um sopro de ar |
 
 ## Regras gerais
 - **Estilo:** o mesmo da série. Nenhuma cena parada; emoção clara no rosto e no corpo.
@@ -101,8 +102,8 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 23 | 1:21,0–1:25,4 | Ele pula e corre. Uma figura de macacão cinza e capacete, bem menor que ele, segura seu braço | Ele correu. Uma figura baixinha, de capacete, agarrou o braço dele. | Anda de lado com ele e para de uma vez. **Passagem:** soco de câmera | Botas, puxão. Pânico |
 | 24 | 1:25,4–1:28,8 | Ele empurra e a figura cai. Atrás dele, mais três saem da luz. Os quatro erguem Antônio do chão | Ele derrubou a primeira. Aí vieram mais três. | Gira em volta da luta. **Passagem:** porta que fecha em sombra | Tecido, grunhidos estranhos. Luta perdida |
 | 25 | 1:28,8–1:33,7 | Uma escadinha balança. A mão dele segura o corrimão; os dedos soltam, um por um. A porta fecha e some no metal liso | Ele segurou na escada o quanto deu. E a porta... fechou. | Mergulha na mão e recua até a nave inteira. **Passagem:** mergulho 3D no metal | Porta pesada. Depois, nada |
-| 26 | 1:33,7–1:40,1 | O metal da nave vira espelho. Nele aparecem o trator apagado e um rosto sem olhos nem boca: o de quem assiste. Letreiro: 1 EMOJI | Agora é você ali, no meio da roça. Qual a sua cara nessa hora? Comenta só o emoji. | Chega perto do reflexo; o rosto vai trocando de expressão. **Passagem:** o metal apaga | Coração e vento. Convite |
-| 27 | 1:40,1–1:47,8 | Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2 | Na parte dois, a gente entra com ele. Segundo ele, foram mais de quatro horas lá dentro. | Anda até a porta que abre. **Passagem:** tudo apaga | Sopro de ar, nota aguda, corte |
+| 26 | 1:33,7–1:49,8 | Espelho no metal da nave, com um rosto em branco. Duas fotos caem na mesa: 1ª NOITE e 2ª NOITE. Antônio, de costas, volta sozinho para o trator. O espelho de novo: VOCÊ VOLTAVA? A tela se divide em duas: VOLTAVA 💪 e NEM PAGANDO 😱 (alguém escondido na coberta). Uma caixa de comentário troca um emoji pelo outro | Agora responde sem mentir. Ele já tinha visto a luz duas vezes... e voltou pra roça, sozinho. Você voltava? Se voltava, comenta o bracinho forte. Se nem pagando... comenta a carinha de medo. Quero ver quem tem coragem. | Uma batida de câmera a cada frase; a metade escolhida acende e a outra escurece. **Passagem:** círculo que abre | Solidão, um silêncio na pergunta, ritmo de desafio no fim |
+| 27 | 1:49,8–1:57,5 | Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2 | Na parte dois, a gente entra com ele. Segundo ele, foram mais de quatro horas lá dentro. | Anda até a porta que abre. **Passagem:** tudo apaga | Sopro de ar, nota aguda, corte |
 
 ## Fontes e dúvidas
 - **As duas primeiras noites, o pouso e a captura:** Wikipédia em português (Caso Vilas-Boas) e dois artigos da Revista UFO.

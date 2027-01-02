@@ -1,7 +1,7 @@
 import numpy as np,subprocess
 from scipy.signal import butter,sosfilt,fftconvolve
 from scipy.io import wavfile
-sr=48000;D=107.8;N=int(sr*D);r=np.random.default_rng(14);T=np.arange(N)/sr
+sr=48000;D=117.5;N=int(sr*D);r=np.random.default_rng(14);T=np.arange(N)/sr
 x=np.load('../vb1/voz.npy');v=np.zeros(N);v[:min(N,len(x))]=x[:N]
 def fl(x,a,k):return sosfilt(butter(2,a,k,fs=sr,output='sos'),x)
 lp=lambda x,a:fl(x,a,'low');bp=lambda x,a,b:fl(x,[a,b],'band')
@@ -48,7 +48,7 @@ def rise(t,d,k=.25):n=int(sr*d);add(F,t,bp(nz(d),600,5000)[:n]*np.linspace(0,1,n
 def music(t0,seq,k,d=2.5):P_([(t0+a,n) for a,n in seq],k,d)
 
 import json
-Kc=[0, 2.97, 5.14, 9.18, 12.4, 14.24, 19.14, 20.84, 24.25, 29.15, 34.22, 39.66, 41.58, 45.74, 47.34, 53.2, 57.26, 60.16, 65.93, 69.56, 74.57, 78.41, 80.99, 85.43, 88.75, 93.7, 100.08, 107.8]
+Kc=[0, 2.97, 5.14, 9.18, 12.4, 14.24, 19.14, 20.84, 24.25, 29.15, 34.22, 39.66, 41.58, 45.74, 47.34, 53.2, 57.26, 60.16, 65.93, 69.56, 74.57, 78.41, 80.99, 85.43, 88.75, 93.7, 109.75, 117.5]
 def env_(d,a=.4,b=.4):t=tt(d);return np.clip(t/a,0,1)*np.clip((d-t)/b,0,1)
 def luz(a,d,k=.12,o=1):
     # voz da luz: zumbido que ondula, sempre o mesmo som na temporada
@@ -169,11 +169,21 @@ add(F,W('c24',77.75),whoosh(.3),.6);imp(W('c24',78.0),1.5);terra_(W('c24',78.02)
 # 25 dedos soltando, porta
 luz(88.7,2.4,.07);ranger(88.9,.9,.07);ranger(89.8,.5,.06);corda(88.8,[57,58,64],2.5,.26);drone(88.7,2.5,[33,34],.34,460,.3);a0=W('c25',81.72);[(add(F,a0+.25+i*.17,tone(420-i*45,.2,22)+.5*hit(.2,500,3000,50),.35),P_([(a0+.25+i*.17,64-i*3)],.14,1.5)) for i in range(4)];imp(W('c25',83.0),.35);add(F,W('c25',83.05),lp(hit(.5,90,1200,7),900),.3);imp(W('c25',83.85),1.6);add(F,W('c25',83.85),clank(260),.35)
 # 26 convite
-heart(94,100,.8,.55);vento_(93.8,100,.09);add(M,93.9,pad([45,52,57],6,.8,.7,0,620),.26);P_([(94.3,57),(95.5,60),(96.7,64),(W('c26',88.34),69)],.12,3.5);[add(F,W('c26',87.6)+i/1.9,pop(),.24) for i in range(4)];add(F,W('c26',88.84),pop(),.32);imp(W('c26',84.95),.6)
+w6=lambda s:W('c26',200+s)
+heart(w6(4.1),w6(6.1),.5,.6);drone(w6(3.9),2.5,[33,40],.3,460,.2);imp(w6(5.08),.7)
+for s,n in((6.54,57),(7.48,58)):add(F,w6(s),paperS(1.2),.5);add(F,w6(s),clank(1500),.1);P_([(w6(s),n)],.16,3)
+zumb(w6(6.2),2,.1);vento_(w6(8.2),w6(11.3),.16);motor(w6(8.3),w6(11.1),30,.05);[terra_(w6(s),.5) for s in np.arange(8.5,10.9,.42)];add(M,w6(8.2),pad([45,52,57],3.1,.5,.5,0,620),.24);P_([(w6(10.6),60)],.13,3.5)
+imp(w6(11.26),.9);heart(w6(11.3),w6(12.3),.5,.8);rise(w6(11.9),.45,.16)
+for a,b,q in((12.4,14.75,[45,52,57,52]),(17.68,19.9,[45,52,57,60])):
+    for k,s in enumerate(np.arange(a,b,.22)):add(M,w6(s),pizz(q[k%4],.5),.3)
+    [bm(w6(s),.55) for s in np.arange(a,b,.44)]
+imp(w6(12.42),.9);add(F,w6(13.62),pop(),.45);add(F,w6(13.66),clank(700),.16);add(M,w6(13.62),pad([57,61,64,69],1.1,.05,.6,0,2200),.3)
+imp(w6(14.84),.8);viol(w6(14.9),w6(17.5),.11,[57,58,57,56],.14);luz(w6(14.9),2.5,.06);add(F,w6(16.6),pop(),.45);sting(w6(16.62),1,.09)
+add(F,w6(17.7),whoosh(.3),.4);[add(F,w6(17.9)+i/2.2,tick(1500),.3) for i in range(5)];imp(w6(18.6),.6);rise(w6(19.0),.9,.18)
 # 27 gancho
-zumb(100.1,7.2,.1);drone(100.1,7.1,[33,40,45],.28,520,.1);add(M,100.2,pad([69,76,81],6.9,1.5,.3,.15,2600),.09);imp(W('c27',90.4),.8);q=tt(1.9);add(F,W('c27',92.9),bp(nz(1.9)[:len(q)],300,2600)*env_(1.9,.4,.7),.16);add(F,W('c27',92.9),clank(380),.2);luz(W('c27',93.0),3.8,.08);imp(W('c27',93.8),.7);heart(103.5,106.7,.55,.55);grito(105.6,1.4,.05,500,1300);rise(105.9,1.2,.25);imp(107.1,1.6)
+zumb(109.77,7.2,.1);drone(109.77,7.1,[33,40,45],.28,520,.1);add(M,109.87,pad([69,76,81],6.9,1.5,.3,.15,2600),.09);imp(W('c27',90.4),.8);q=tt(1.9);add(F,W('c27',92.9),bp(nz(1.9)[:len(q)],300,2600)*env_(1.9,.4,.7),.16);add(F,W('c27',92.9),clank(380),.2);luz(W('c27',93.0),3.8,.08);imp(W('c27',93.8),.7);heart(113.2,116.4,.55,.55);grito(115.3,1.4,.05,500,1300);rise(115.6,1.2,.25);imp(116.8,1.6)
 # silencios de verdade
-for a,b,k in((W('c14',42.05)+.25,47.05,.02),(18.9,19.12,.15),(W('c17',53.9),W('c17',54.05)+.3,.3),(W('c21',70.2),W('c21',70.43),.1),(W('c25',84.25),93.45,.08),(107.45,107.8,.3)):
+for a,b,k in((W('c14',42.05)+.25,47.05,.02),(18.9,19.12,.15),(W('c17',53.9),W('c17',54.05)+.3,.3),(W('c21',70.2),W('c21',70.43),.1),(W('c25',84.25),93.45,.08),(117.15,117.5,.3)):
     g_=1-(1-k)*np.clip((np.arange(len(M))/sr-a)/.12,0,1)*np.clip((b-np.arange(len(M))/sr)/.12,0,1);M*=g_;F*=g_
 w=nz(D);F[:N]+=lp(w,500)[:N]*.025*(.6+.4*np.sin(T*.7))
 for i,(ty,*q) in enumerate(json.load(open('../vb1/tr.json'))):
@@ -194,10 +204,10 @@ ch_=[]
 for i in(ir,ir2):
     o=vv+duck*((M[:N]+wet(i))*.62+F[:N]*.6);ch_.append(np.tanh(o*np.clip((D-T)/.45,0,1)))
 bed=duck*(M[:N]*.62+F[:N]*.6)
-for a in range(0,105,5):
+for a in range(0,115,5):
     s=slice(a*sr,(a+5)*sr);print(a,'dB %.1f'%(20*np.log10(np.sqrt(np.mean(vv[s]**2))/np.sqrt(np.mean(bed[s]**2)))),end=' | ')
 print()
-for a in np.arange(0,107,.4):
+for a in np.arange(0,116.8,.4):
     s=slice(int(a*sr),int((a+.4)*sr));rv=np.sqrt(np.mean(vv[s]**2));q=20*np.log10(rv/np.sqrt(np.mean(bed[s]**2)))
     if rv>.06 and q<3:print('%.1f:%.1f'%(a,q),end=' ')
 wavfile.write('raw14.wav',sr,(np.stack(ch_,1)*.92*32767).astype(np.int16))
