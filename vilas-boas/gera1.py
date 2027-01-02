@@ -9,16 +9,16 @@ C=[
 ("Título: O HOMEM QUE FOI LEVADO. As letras são sulcos na roça e acendem em vermelho","(sem fala)","Sobe e mostra a roça inteira","círculo que abre","Impacto e ronco de motor",1.9),
 ("Mapa antigo: Brasil, Minas Gerais, e a ponta perto de São Paulo. Uma luzinha acende: SÃO FRANCISCO DE SALES, 1957","Minas Gerais, mil novecentos e cinquenta e sete.","Voa pelo mapa até a luzinha","mergulho no mapa","Viola de leve. Calma",None),
 ("Casa de fazenda no fim da tarde, mesa cheia, irmãos rindo. Antônio limpa a mão de graxa e sorri","Antônio tinha vinte e três anos. Família grande, todo mundo na roça.","Anda de lado pela varanda, com a mesa em camadas","varrida lateral em camadas","Pratos, risadas. Carinho",None),
-("O dia vira noite sobre o trator: o sol desce, a lua sobe, e a máquina continua andando","O trator não parava nem de noite. E a noite... era a vez dele.","O céu gira por trás do trator","céu girando","Motor ritmado. Sossego",None),
-("5 DE OUTUBRO, 23H. Quarto escuro, dois irmãos voltando da festa. Um risco branco entra pela veneziana","Cinco de outubro. Voltando de uma festa, ele viu uma luz no terreiro.","Aproxima da fresta da janela","mergulho na fresta","Grilos param um por um. Estranheza",None),
+("O dia vira noite sobre o trator: o sol desce, a lua sobe, e a máquina continua andando","De dia, o trator era dos empregados. De noite... era dele.","O céu gira por trás do trator","céu girando","Motor ritmado. Sossego",None),
+("5 DE OUTUBRO, 23H. Quarto escuro, dois irmãos voltando da festa. Um risco branco entra pela veneziana","Cinco de outubro. Ele e o irmão iam dormir... e uma luz entrou pela janela.","Aproxima da fresta da janela","mergulho na fresta","Grilos param um por um. Estranheza",None),
 ("Os dois colados na janela; as listras de luz correm pelos rostos deles","Irmão: Que claridade é essa?","Plano fechado nos dois, respirando","corte seco","Sussurro, madeira rangendo. Medo",None),
 ("A luz sobe para o telhado e desce em dezenas de fios pelos vãos das telhas; eles se encolhem","Ela passou pro telhado... e entrou pelos vãos das telhas.","Gira e olha para cima, com os fios em 3D","cubo","Zumbido passando por cima. Pavor",None),
 ("Tudo apaga. Os dois no escuro, só os olhos abertos. Uma plaquinha: 1ª NOITE","Depois sumiu.","Parada tensa, quase imóvel","corte seco","Silêncio total",None),
 ("14 DE OUTUBRO. Trator na roça, outro irmão ao lado. Na ponta do campo, uma bola vermelha acende","Nove dias depois, no trator, com outro irmão. Uma luz vermelha, na ponta do campo.","Anda de lado com o trator; a bola cresce no fundo","varrida lateral em camadas","Motor e nota aguda. Alerta",None),
 ("Antônio pula e corre pela terra; a bola escapa para o lado, ele muda de rumo, ela escapa de novo","Ele correu atrás. E ela fugia, como se brincasse com ele.","Corre junto, com viradas bruscas","soco de câmera","Passos, sopro da luz. Coragem virando dúvida",None),
 ("Antônio para, sem ar, mãos nos joelhos. Lá longe, a bola solta raios e apaga. 2ª NOITE","Quando ele desistiu... ela apagou.","Mergulha no rosto suado dele","mergulho 3D no rosto","Respiração, silêncio. Inquietação",None),
-("16 DE OUTUBRO, MADRUGADA. Visto do alto: o trator minúsculo, sozinho, com um farol no meio do preto","Aí veio a terceira noite. E dessa vez, ele tava sozinho.","Desce do céu bem devagar","descida do céu","Motor pequeno e longe. Solidão",None),
-("Uma estrela vermelha no céu. Ela cresce. Cresce mais. O rosto dele fica vermelho","Uma estrela vermelha... que não parava de crescer.","Aproxima em três degraus","reflexo no olho dele","Nota subindo sem parar. Tensão",None),
+("16 DE OUTUBRO, 1H. Visto do alto: o trator minúsculo, sozinho, com um farol no meio do preto","Aí veio a terceira noite. Uma da manhã. E dessa vez, sem testemunha.","Desce do céu bem devagar","descida do céu","Motor pequeno e longe. Solidão",None),
+("Uma estrela vermelha no céu. Ela cresce. Cresce mais. O rosto dele fica vermelho","Uma estrela vermelha, que não parava de crescer.","Aproxima em três degraus","reflexo no olho dele","Nota subindo sem parar. Tensão",None),
 ("O objeto inteiro em cima do trator: forma de ovo, três pontas na frente, uma cúpula girando. Letreiro: 50 METROS","Um objeto oval parou em cima do trator. Cinquenta metros de altura.","De baixo para cima, mostrando o tamanho","giro em volta","Ronco grave, poeira. Assombro",None),
 ("Três pés de metal saem de baixo e cravam na terra; a poeira voa em ondas vermelhas","Três pés de metal saíram de baixo. E ele pousou.","Treme no impacto, na altura do chão","poeira cobre a tela","Metal abrindo, pancada. Susto",None),
 ("Mão girando a partida. Nada. O farol pisca e morre. Só sobra a luz vermelha","Antônio: Pega! Pega, pelo amor de Deus!","Vai e volta entre a mão e o rosto","corte seco","Partida falhando. Desespero",None),
@@ -76,7 +76,7 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 11 | 5 DE OUTUBRO, 23H |
 | 14, 17 | 1ª NOITE / 2ª NOITE |
 | 15 | 14 DE OUTUBRO |
-| 18 | 16 DE OUTUBRO, MADRUGADA |
+| 18 | 16 DE OUTUBRO, 1H |
 | 20 | 50 METROS |
 | 26 | 1 EMOJI |
 | 27 | PARTE 2 |
