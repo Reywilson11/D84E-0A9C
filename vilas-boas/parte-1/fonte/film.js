@@ -652,7 +652,7 @@ const janela=(x,y,w,h,f,c='#2c2620')=>{rect(x-22,y-22,w+44,h+44,c,8);g.save();g.
 const RELI=(x,y,s,h)=>at(x,y,s,()=>{for(const k of[-1,1])rect(-15,k*34-10,30,26,'#2a1c14');circ(0,0,27,'#c9a24a');circ(0,0,21,'#f6f1e0');limb([[0,0],[Math.sin(h)*15,-Math.cos(h)*15]],3.5,'#a8271c');limb([[0,0],[9,3]],4,'#14181c')});
 // ===== PROFUNDIDADE: câmera com camadas, mergulho no rosto, cubo, portas =====
 let SI=0,XT=null,CM_=null,DP=0,IC=0;
-const MOV=[];
+const MOV=[[26.4, 29.15, 600, 1240, 1.14, 1.12], [31.9, 34.22, 420, 1000, 1.1, 1.1], [43.2, 45.74, 540, 1130, 1.16, 1.1], [62.3, 65.93, 620, 980, 1.3, 1.1], [87.2, 88.75, 540, 980, 1.14, 1.12], [97.4, 100.08, 540, 1060, 1.12, 1.1], [102.6, 107.8, 540, 1020, 1.14, 1.1]];
 function cam(cx,cy,z,f,sh=0,t=0){
  cx+=20*Math.sin(T*.62);cy+=8*Math.cos(T*.7);let Zf=1,bz=1;const w=(sx,sy,Z,q)=>{const k=z*1.012*Zf;cx+=q*(sx-540)/k;cy+=q*(sy-960)/k;Zf*=Z};
  for(const[a,b,sx,sy,Z,B=1]of MOV)if(T>=a&&a>=K5[SI]-.01&&a<K5[SI+1]&&(T<b||b>K5[SI+1]-.1)){const e=eio(p(T,a,b));w(sx,sy,lerp(1,Z,e),e*(1-1/Z)*1.25);bz*=lerp(1,B,e)}
@@ -1348,7 +1348,7 @@ const S5=[
 ];
 const i2=x=>x<300?'#c9a24a':x<700?'#8c4a30':'#7f9a6a';
 const NS=S5.length,END=107.8,K5=[0, 2.97, 5.14, 9.18, 12.4, 14.24, 19.14, 20.84, 24.25, 29.15, 34.22, 39.66, 41.58, 45.74, 47.34, 53.2, 57.26, 60.16, 65.93, 69.56, 74.57, 78.41, 80.99, 85.43, 88.75, 93.7, 100.08, 107.8];
-const TR=[["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"], ["cut"]];
+const TR=[["cut"], ["punch", 0.35], ["rosto", 0.6, 540, 890, 6, 540, 900, 1.5], ["flip", 0.55, 1], ["trav", 0.55, 1, "#3c130d"], ["rosto", 0.65, 545, 1130, 6, 540, 960, 1.5], ["iris", 0.55], ["rosto", 0.65, 540, 970, 6, 540, 960, 1.5], ["trav", 0.6, -1, "#2a1710"], ["cubo", 0.6, 1], ["rosto", 0.6, 540, 880, 6, 540, 1000, 1.5], ["cubo", 0.5, -1], ["cut"], ["trav", 0.55, 1, "#05080c"], ["punch", 0.35], ["flip", 0.5, -1], ["rosto", 0.65, 556, 945, 7, 540, 960, 1.5], ["iris", 0.6], ["rosto", 0.65, 658, 1067, 7, 480, 560, 1.6], ["cubo", 0.55, 1], ["trav", 0.5, -1, "#5a1f16"], ["punch", 0.35], ["flip", 0.45, 1], ["porta", 0.5], ["rosto", 0.65, 500, 980, 6, 540, 1000, 1.5], ["rosto", 0.65, 540, 1060, 6, 540, 960, 1.5]];
 const mk=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c.getContext('2d')},A=mk(),B=mk();
 function paint(ctx,i,t){g=ctx;SI=i;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle=C.ink;g.fillRect(0,0,W,H);g.save();S5[i](t-K5[i],t);g.restore();g.globalAlpha=1;g=G}
 function put(ctx,z,a,x=0,y=0){G.globalAlpha=a;G.drawImage(ctx.canvas,540-540*z+x,900-900*z+y,W*z,H*z);G.globalAlpha=1}
