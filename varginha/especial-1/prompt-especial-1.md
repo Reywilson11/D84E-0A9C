@@ -76,6 +76,8 @@ A criatura, os bombeiros da parte 2 e o muro da parte 1 continuam iguais. As tr�
 | **Valquíria** | #9c6643 | #2a1711, rabo de cavalo, elástico vermelho | camiseta #efb84a com estrela; bermuda #6b4a78 | 0,90 |
 | **Kátia** | #75472d | #120c0c, crespo volumoso, faixa amarela | camiseta #4fa79a; calça #c9b58a | 1,08 |
 
+**A criatura:** agachada, muito magra; pele marrom e oleosa (base rgb 88,50,30; luz rgb 128,78,46; sombra rgb 54,29,19) com brilho; cabeça grande com três saliências arredondadas; olhos grandes e vermelhos; braços longos entre as pernas; boca e nariz quase invisíveis. Movimento mínimo. Nunca ataca.
+
 ## Pessoas novas (visual fictício, sem nome)
 - **O piloto:** boné, óculos escuros na testa, camisa clara.
 - **Ela (fazenda):** uns 50 anos, camisola florida, lenço no cabelo. Assustada, firme.
