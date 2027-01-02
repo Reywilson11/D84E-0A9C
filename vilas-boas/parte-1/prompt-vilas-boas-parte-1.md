@@ -4,7 +4,7 @@ Vídeo vertical 9:16 (1080x1920, 30 fps, no máximo 2min) em animação 2D vetor
 
 ## Guia rápido para o editor
 - **Formato:** 1080x1920, 30 fps, MP4 H.264, som AAC, até uns 22 MB. Vídeo inteiro, sem dividir.
-- **Tempo:** a coluna Tempo é estimada (total perto de 1:56). Os tempos reais entram depois da narração.
+- **Tempo:** a coluna Tempo é estimada (total perto de 1:58). Os tempos reais entram depois da narração.
 - **Ordem de montagem:** 1) narração; 2) cenas em cima da fala; 3) letreiros; 4) legendas; 5) efeitos; 6) música por último.
 - **Volume:** voz uns 9 dB acima da música; final perto de -14,5 LUFS.
 - **Áreas seguras:** legenda perto de y 1545. Nada importante nos 250 px de cima, nos 320 px de baixo nem nos 130 px da direita.
@@ -103,7 +103,7 @@ A mesma luz chega **mais perto a cada noite**: primeiro na janela, depois na pon
 | 24 | 1:34–1:38 | Ele empurra e a figura cai. Atrás dele, mais três saem da luz. Os quatro erguem Antônio do chão | Ele derrubou a primeira. Aí vieram mais três. | Gira em volta da luta. **Passagem:** porta que fecha em sombra | Tecido, grunhidos estranhos. Luta perdida |
 | 25 | 1:38–1:43 | Uma escadinha balança. A mão dele segura o corrimão; os dedos soltam, um por um. A porta fecha e some no metal liso | Ele segurou na escada o quanto deu. E a porta... fechou. | Mergulha na mão e recua até a nave inteira. **Passagem:** mergulho 3D no metal | Porta pesada. Depois, nada |
 | 26 | 1:43–1:50 | O metal da nave vira espelho. Nele aparecem o trator apagado e um rosto sem olhos nem boca: o de quem assiste. Letreiro: 1 EMOJI | Agora é você ali, no meio da roça. Qual a sua cara nessa hora? Comenta só o emoji. | Chega perto do reflexo; o rosto vai trocando de expressão. **Passagem:** o metal apaga | Coração e vento. Convite |
-| 27 | 1:50–1:56 | Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2 | Porque lá dentro... ele disse que ficou mais de quatro horas. | Anda até a porta que abre. **Passagem:** tudo apaga | Sopro de ar, nota aguda, corte |
+| 27 | 1:50–1:58 | Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2 | Na parte dois, a gente entra com ele. Segundo ele, foram mais de quatro horas lá dentro. | Anda até a porta que abre. **Passagem:** tudo apaga | Sopro de ar, nota aguda, corte |
 
 ## Fontes e dúvidas
 - **As duas primeiras noites, o pouso e a captura:** Wikipédia em português (Caso Vilas-Boas) e dois artigos da Revista UFO.

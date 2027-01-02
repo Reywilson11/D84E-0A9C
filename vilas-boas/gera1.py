@@ -26,7 +26,7 @@ C=[
 ("Ele empurra e a figura cai. Atrás dele, mais três saem da luz. Os quatro erguem Antônio do chão","Ele derrubou a primeira. Aí vieram mais três.","Gira em volta da luta","porta que fecha em sombra","Tecido, grunhidos estranhos. Luta perdida",None),
 ("Uma escadinha balança. A mão dele segura o corrimão; os dedos soltam, um por um. A porta fecha e some no metal liso","Ele segurou na escada o quanto deu. E a porta... fechou.","Mergulha na mão e recua até a nave inteira","mergulho 3D no metal","Porta pesada. Depois, nada",None),
 ("O metal da nave vira espelho. Nele aparecem o trator apagado e um rosto sem olhos nem boca: o de quem assiste. Letreiro: 1 EMOJI","Agora é você ali, no meio da roça. Qual a sua cara nessa hora? Comenta só o emoji.","Chega perto do reflexo; o rosto vai trocando de expressão","o metal apaga","Coração e vento. Convite",None),
-("Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2","Porque lá dentro... ele disse que ficou mais de quatro horas.","Anda até a porta que abre","tudo apaga","Sopro de ar, nota aguda, corte",None),
+("Dentro: luz branca, parede sem emenda. Antônio de costas. Uma segunda porta começa a abrir. PARTE 2","Na parte dois, a gente entra com ele. Segundo ele, foram mais de quatro horas lá dentro.","Anda até a porta que abre","tudo apaga","Sopro de ar, nota aguda, corte",None),
 ]
 import re
 t=0;rows=[]
